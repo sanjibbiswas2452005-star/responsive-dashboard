@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h2>DashFlow</h2>
+        <button class="menu-btn" id="menuBtn">☰</button>
+
+        <nav id="navbar">
+            <a href="#">Home</a>
+            <a href="#">Analytics</a>
+            <a href="#">Projects</a>
+            <a href="#">Settings</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="welcome">
+            <div>
+                <h1>Welcome Back!</h1>
+                <p>Here is your dashboard overview.</p>
+            </div>
+            <button class="primary-btn">View Report</button>
+        </section>
+
+        <section class="stats">
+            <div class="card">
+                <span>Total Users</span>
+                <h2>2,450</h2>
+                <p>+12% this month</p>
+            </div>
+
+            <div class="card">
+                <span>Total Projects</span>
+                <h2>128</h2>
+                <p>+8% this month</p>
+            </div>
+
+            <div class="card">
+                <span>Revenue</span>
+                <h2>₹45,000</h2>
+                <p>+15% this month</p>
+            </div>
+        </section>
+
+        <section class="activity">
+            <h2>Recent Activity</h2>
+            <div class="activity-item">
+                <span>Website redesign completed</span>
+                <small>Today</small>
+            </div>
+            <div class="activity-item">
+                <span>New project created</span>
+                <small>Yesterday</small>
+            </div>
+            <div class="activity-item">
+                <span>Monthly report generated</span>
+                <small>2 days ago</small>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
